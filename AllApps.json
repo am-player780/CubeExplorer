@@ -14,6 +14,7 @@
     "category": "Games",
     "description": "ALL NEW ANGRY BIRDS GAME FROM ROVIO -- the #1 mobile game of all time blasts off into space!\n\nAfter a giant claw kidnaps their eggs, the Angry Birds chase it into a wormhole and find themselves floating in a strange new galaxy – surrounded by space pigs! Luckily the Angry Birds have super powers of their own...\n\nAngry Birds Space features over 160 interstellar levels on planets and in zero gravity, resulting in spectacular gameplay ranging from slow-motion puzzles to lightspeed destruction. With regular free updates, brand new birds, brand new superpowers, and a whole galaxy to explore, the sky is no longer the limit!",
     "logo": "https://dn710108.ca.archive.org/0/items/angry-birds-space-for-win-8/Logo.png",
+    "wideLogo": "https://archive.org/download/logo_20240811/WideLogo.scale-100(1).png",
     "screenshots": [],
     "downloadLink": "https://ia601608.us.archive.org/view_archive.php?archive=/34/items/angry-birds-space-for-win-8/1ED5AEA5.AngryBirdsSpace_1.6.1.0_arm_and_x86__p2gbknwb5d8r2.zip&file=1ED5AEA5.AngryBirdsSpace_1.6.1.0_x86__p2gbknwb5d8r2.Appx"
   },
@@ -23,6 +24,7 @@
     "category": "Games",
     "description": "Slice across the screen to deliciously slash and splatter fruit like a true ninja warrior. Be careful of bombs – they are explosive to touch and will put a swift end to your juicy adventure! Fruit Ninja features Classic, Zen and the amazing Arcade mode! Your success will also please the wise ninja Sensei, who will accompany your journey with wise words and fun fruit facts. Fruit Ninja is the messiest and most satisfying fruit game ever!\n\n****\n\nIMPORTANT NOTICE TO PARENTS\n\nThis game may contain:\n\n- The ability to make optional in-app purchases using real money.\n- Links to external social networking sites intended for users over the age of 13.\n- Direct links to the internet which may open the default web browser on your device.\n\nPrivacy Policy: http://www.halfbrick.com/pp\nTerms of Service: http://www.halfbrick.com/tos",
     "logo": "https://dn721808.ca.archive.org/0/items/fruit-ninja-for-win-8/Logo.png",
+    "wideLogo": "https://archive.org/download/fruit-ninja-for-win-8/TileWideImage.png",
     "screenshots": [
       "https://web.archive.org/web/2im_/https://store-images.microsoft.com/image/apps.12203.9007199266251580.0c76de68-0220-4031-99e2-5f6f98e18980.17581023-21d9-4b84-aac7-a06bba9ee1cc?w=672&h=378&q=80&mode=letterbox&background=%23FFE4E4E4&format=jpg",
       "https://web.archive.org/web/2im_/https://store-images.microsoft.com/image/apps.9737.9007199266251580.0964afde-d7af-4fab-90e8-8e2738001de6.d86f1b71-593b-4368-ba52-52acbe4b4615?w=672&h=378&q=80&mode=letterbox&background=%23FFE4E4E4&format=jpg",
@@ -56,12 +58,10 @@
     },
     "systemRequirements": {
       "minimum": {
-        "os": "Windows 8",
-        "architecture": "x86, ARM"
+        "os": "Windows 8"
       },
       "recommended": {
-        "os": "Windows 10",
-        "architecture": "ARM, x86"
+        "os": "Windows 10"
       }
     }
   },
@@ -71,6 +71,7 @@
     "category": "Games",
     "description": "Cut the Rope is a popular physics-based puzzle video game developed by ZeptoLab. The main goal is to feed a small green creature named Om Nom by swiping your finger to cut ropes holding a piece of candy. You must time your cuts and use gravity to guide the candy into his mouth.",
     "logo": "https://dn710205.ca.archive.org/0/items/cut-the-rope-for-win-8/logo.png",
+    "wideLogo": "https://archive.org/download/cut-the-rope-for-win-8/logowide.png",
     "screenshots": [],
     "downloadLink": "https://ia601609.us.archive.org/view_archive.php?archive=/17/items/cut-the-rope-for-win-8/ZeptoLabUKLimited.CutTheRope_1.2.0.43.zip&file=ZeptoLabUKLimited.CutTheRope_1.2.0.43_x86__sq9zxnwrk84pj.Appx"
   },
@@ -134,6 +135,7 @@
     "category": "Games",
     "description": "The Harvest is a science fiction themed Action RPG that takes place on future Earth, some years after the fallout of a destructive alien invasion. These aliens, who have been come to be known as The Harvesters, use humans and animals to create cyborgs: crude amalgamations of flesh and machinery. Mankind, in the form of the Global Defence Force is fighting a war against The Harvesters using human controlled mechanized infantry units. The GDF army has been deployed to various parts of the world in order to fight back against The Harvesters in hope of restoring Earth to its rightful owners. You are part of a group that has been sent to investigate reported Harvester activity in the region of the ruins of an ancient city that was once used as military base for an organization that was a precursor to the GDF, which is where the game begins. The game world of The Harvest has been designed to provide not only visceral combat, but opportunities for exploration, character customization, and story progression. As players make their way through each game area, they must not only fight off wave after wave of The Harvester horde, but find hidden upgrades, perform story actions, and defeat large and imposing enemy boss units in order to move on to the next area.\n\nThe Harvest has been designed from the ground up to be the best looking 3D mobile phone game to date, with innovative touch screen gameplay that brings Action RPG games on mobile devices out of the dark ages. Players are immediately immersed in an Action RPG game experience tailored to mobile phones, taking all the best from the genre, while removing the tedium and repetitiveness that is usually associated with games of this nature. At the same time, they are immersed into a deep and intriguing story that will leave them wanting to find out more",
     "logo": "https://dn721803.ca.archive.org/0/items/the-harvest-hd-for-win-8/1.png",
+    "wideLogo": "https://archive.org/download/the-harvest-hd-for-win-8/2.png",
     "screenshots": [],
     "downloadLink": "https://ia601601.us.archive.org/view_archive.php?archive=/25/items/the-harvest-hd-for-win-8/Microsoft.TheHarvestHD_1.2.0.82_x86_and_arm__8wekyb3d8bbwe.zip&file=Microsoft.TheHarvestHD_1.2.0.82_x86__8wekyb3d8bbwe.Appx"
   },
@@ -297,6 +299,7 @@
     "category": "Games",
     "description": "The legendary platforming hero is back in a brand new adventure!",
     "logo": "https://dn710108.ca.archive.org/0/items/rayman-jungle-run-for-win-8/Logo.png",
+    "wideLogo": "https://archive.org/download/rayman-jungle-run-for-win-8/WideLogo.png",
     "screenshots": [
       "https://ia800701.us.archive.org/view_archive.php?archive=/22/items/rayman-jungle-run-for-win-8/MSSTOREsshots_RMANJUNGLERUN.zip&file=apps.3704.9007199266244420.e15e978e-cb5c-48d1-b869-a36dab46ca08.jpeg",
       "https://ia600701.us.archive.org/view_archive.php?archive=/22/items/rayman-jungle-run-for-win-8/MSSTOREsshots_RMANJUNGLERUN.zip&file=apps.14119.9007199266244420.25888daa-e395-45db-80ad-8e9dfb37f390.jpeg",
@@ -331,12 +334,10 @@
     },
     "systemRequirements": {
       "minimum": {
-        "os": "Windows 8",
-        "architecture": "x86, ARM"
+        "os": "Windows 8"
       },
       "recommended": {
-        "os": "Windows 10",
-        "architecture": "ARM, x86"
+        "os": "Windows 10"
       }
     }
   },
